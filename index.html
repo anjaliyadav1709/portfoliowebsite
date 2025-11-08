@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anjali-Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(0, 0, 33);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(11, 11, 60);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+        nav ul li a:hover {
+
+            color: rgb(153, 153, 226);
+            font-size: 1.04rem;
+        }
+
+        main hr {
+            border: 0;
+            background-color: #9c97f1;
+            height: 1.2px;
+            margin: 60px 84px;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 140px 0;
+
+        }
+
+        .firstsection>div {
+            width: 30%;
+
+        }
+
+        .leftsection {
+
+            font-size: 2rem;
+
+        }
+
+        .leftsection .buttons {
+            padding: 50px 0;
+        }
+
+        .leftsection .btn {
+            padding: 12px;
+            background: #1e2167;
+            color: white;
+            border: 2px solid white;
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;
+
+        }
+
+        .rightsection img {
+
+            width: 80%;
+
+        }
+
+        .purple {
+            color: rgb(170, 107, 228);
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        #element {
+            color: rgb(170, 107, 228);
+
+        }
+
+        .secondsection {
+    max-width: 76vw;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.secondsection h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.secondsection h2 {
+    font-size: 1.4rem;
+    margin: 20px 0;
+    color: rgb(170, 107, 228);
+}
+
+.secondsection .box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    gap: 80px;
+    padding-top: 30px;
+    position: relative;
+}
+
+.secondsection .vertical {
+    background-color: transparent;
+    height: auto;
+    width: 200px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.image-top {
+    width: 40px;
+    margin-bottom: 10px;
+    position: static;
+}
+
+.vertical-title {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.vertical-desc {
+    font-size: 0.85rem;
+    color: gray;
+    line-height: 1.4;
+}
+
+
+        footer {
+            background-color: #0e0e1a;
+
+        }
+
+        .footer {
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer>div {
+            width: 223px;
+        }
+
+        footer .footer-rights {
+            text-align: center;
+            color: gray;
+            padding: 12px 0;
+        }
+    </style>
+
+
+</head>
+
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Anjali's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#project">Project</a></li>
+                    <li><a href="#contact">Contact me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="firstsection">
+            <div class="leftsection">
+                Hi, My name is <span class="purple">Anjali</span>
+                <div>and I am a passionate</div>
+                <span id="element"></span>
+                <div class="buttons">
+                    <a href="assets/Anjali_Yadav_Resume.pdf" download class="btn">Download Resume</a>
+
+                    <a href="https://github.com/anjaliyadav1709" target="_blank" class="btn">Visit GitHub</a>
+                </div>
+            </div>
+            <div class="rightsection">
+                <img src="assets/pg.png" alt="">
+            </div>
+        </section>
+
+        <hr>
+
+        
+        <section id="about" style="max-width: 80vw; margin: auto; padding: 40px 0;">
+            <h2 style="font-size: 2rem;">About Me</h2>
+            <p style="color: gray; font-size: 1rem; line-height: 1.6;">
+                I'm Anjali Yadav, a Computer Science student at PSIT Kanpur with a strong foundation in web development,
+                C++, and problem-solving.
+                I love building clean, user-friendly websites and continuously learning new technologies. I aim to
+                become a full-stack developer and contribute to impactful software solutions.
+            </p>
+        </section>
+
+        
+        <section id="services" style="max-width: 80vw; margin: auto; padding: 40px 0;">
+            <h2 style="font-size: 2rem;">Services</h2>
+            <ul style="color: gray; font-size: 1rem; line-height: 2;">
+                <li>💻 Web Design – Clean and responsive design with modern UI/UX.</li>
+                <li>🛠️ Frontend Development – Using HTML, CSS, JavaScript.</li>
+                <li>⚙️ UI Enhancements – Animations, transitions, and responsiveness.</li>
+            </ul>
+        </section>
+
+        <!-- 👇 KEEP YOUR EXISTING PROJECT SECTION (NO CHANGES) -->
+
+        <section class="secondsection" id="project">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+            <h2>Projects:</h2>
+            <div class="box">
+                <!-- your existing vertical divs -->
+                 <!-- Project 1: Melodia Chatbot -->
+    <div class="vertical">
+    <img class="image-top" src="assets/developer.png" alt="">
+    <div class="vertical-title">
+        Melodia – Music Recommender
+    </div>
+    <div class="vertical-desc">
+        Built an intelligent chatbot that recommends songs based on the user's mood and preferences using natural language input.
+        <br><br>
+        <strong>Technologies:</strong> Python, Flask, NLTK (NLP), Spotify API, HTML, CSS, JavaScript
+        <br>
+        <strong>Skills Demonstrated:</strong> Natural Language Processing, API Integration, Sentiment Analysis, Backend Development, User Experience Design, Debugging, Problem Solving
+        <br><br>
+        The system understands emotional tone using sentiment analysis and fetches matching songs in real time. The chatbot interface enables casual conversations while delivering relevant recommendations dynamically.
+    </div>
+</div>
+
+    <div class="vertical">
+    <img class="image-top" src="developer.png" alt="">
+    <div class="vertical-title">
+        Personal Portfolio Website
+    </div>
+    <div class="vertical-desc">
+        Created a responsive, multi-section website to showcase personal projects, skills, resume, and contact details.
+        <br><br>
+        <strong>Technologies:</strong> HTML, CSS, JavaScript, Typed.js, GitHub Pages
+        <br>
+        <strong>Skills Demonstrated:</strong> Web Design, Frontend Development, UI/UX, Responsive Layout, Git & GitHub, Hosting, Clean Code Structure
+        <br><br>
+        The site includes smooth navigation, animated text effects, and mobile-friendly styling. Resume and GitHub links are integrated for professional accessibility. Live hosted on GitHub Pages.
+    </div>
+</div>
+
+            </div>
+        </section>
+
+        
+        <section id="contact" style="max-width: 80vw; margin: auto; padding: 40px 0;">
+            <h2 style="font-size: 2rem;">Contact Me</h2>
+            <p style="color: gray; font-size: 1rem; line-height: 1.8;">
+                📧 Email: <a href="mailto:anjali1709abc@email.com"
+                    style="color: #a76fe8;">anjali1709abc@email.com</a><br>
+                📞 Phone: <a href="tel:+917052146085" style="color: #a76fe8;">+91-7052146085</a><br>
+                🔗 LinkedIn: <a href="https://linkedin.com/in/anjali-yadav-62921b315" target="_blank"
+                    style="color: #a76fe8;">Anjali Yadav</a>
+            </p>
+        </section>
+    </main>
+
+    
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Anjali's Developer Portfolio</h3>
+            </div>
+            <div class="footer-second">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="footer-rights">
+            Copyright &#169; anjalisportfolio.com | All rights reserved
+        </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Web Designer', 'Vedio Editor'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
